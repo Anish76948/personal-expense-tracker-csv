@@ -1,0 +1,75 @@
+$ python tracker.py
+=== Personal Expense Tracker ===
+
+1) Add  2) View all  3) Filter  4) Summary  5) Quit
+Choose an option (1-5): 2
+
+#   Date        Category    Description                     Amount
+------------------------------------------------------------------
+1   2026-10-03  Food        Campus cafeteria lunch          145.00
+2   2026-10-05  Travel      Metro smart card recharge       300.00
+3   2026-10-08  Study       Python reference notebook       220.00
+4   2026-10-12  Bills       Mobile prepaid data plan        299.00
+5   2026-10-16  Fun         Weekend movie ticket            260.00
+6   2026-10-21  Food        Groceries and fresh fruit       480.50
+7   2026-11-02  Bills       Hostel Wi-Fi share              550.00
+8   2026-11-06  Study       Online course printouts         135.00
+9   2026-11-10  Travel      Auto rickshaw to workshop        95.00
+10  2026-11-14  Food        Evening coffee and snacks       110.00
+11  2026-11-19  Fun         Badminton court booking         320.00
+12  2026-11-24  Study       USB flash drive for backup      450.00
+------------------------------------------------------------------
+Total                                                      3364.50
+
+1) Add  2) View all  3) Filter  4) Summary  5) Quit
+Choose an option (1-5): 3
+
+Filter by: 1) Category  2) Month (YYYY-MM)
+Choose filter (1-2): 1
+Enter category to match: Food
+
+#   Date        Category    Description                     Amount
+------------------------------------------------------------------
+1   2026-10-03  Food        Campus cafeteria lunch          145.00
+2   2026-10-21  Food        Groceries and fresh fruit       480.50
+3   2026-11-14  Food        Evening coffee and snacks       110.00
+------------------------------------------------------------------
+Total                                                       735.50
+
+1) Add  2) View all  3) Filter  4) Summary  5) Quit
+Choose an option (1-5): 3
+
+Filter by: 1) Category  2) Month (YYYY-MM)
+Choose filter (1-2): 2
+Enter month (YYYY-MM): 2026-11
+
+#   Date        Category    Description                     Amount
+------------------------------------------------------------------
+1   2026-11-02  Bills       Hostel Wi-Fi share              550.00
+2   2026-11-06  Study       Online course printouts         135.00
+3   2026-11-10  Travel      Auto rickshaw to workshop        95.00
+4   2026-11-14  Food        Evening coffee and snacks       110.00
+5   2026-11-19  Fun         Badminton court booking         320.00
+6   2026-11-24  Study       USB flash drive for backup      450.00
+------------------------------------------------------------------
+Total                                                      1660.00
+
+1) Add  2) View all  3) Filter  4) Summary  5) Quit
+Choose an option (1-5): 4
+
+=== Expense Summary ===
+Category               Total
+----------------------------
+Bills                 849.00
+Study                 805.00
+Food                  735.50
+Fun                   580.00
+Travel                395.00
+----------------------------
+Grand Total          3364.50
+Total entries: 12
+Biggest single expense: Hostel Wi-Fi share (Bills, 2026-11-02) - 550.00
+
+1) Add  2) View all  3) Filter  4) Summary  5) Quit
+Choose an option (1-5): 5
+Goodbye!
